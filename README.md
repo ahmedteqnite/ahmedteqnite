@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Muhammad+Ahmed+Shaikh;Full+Stack+Engineer;4%2B+Years+Building+Production+SaaS+Platforms;15%2B+Projects+for+Multiple+Clients;Let's+build+something+great!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Muhammad+Ahmed+Shaikh;Full+Stack+Engineer;4%2B+Years+Building+Production+SaaS+Platforms;Let's+build+something+great!" alt="Typing SVG" />
 </p>
 
 <h1 align="center">Full Stack Engineer | Next.js, React, TypeScript & Node.js</h1>
