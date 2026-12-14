@@ -38,7 +38,7 @@ I'm comfortable owning entire product modules end-to-end, from database architec
 |---|---|
 | **Frontend** | Next.js (13/14/15, App Router), React, TypeScript, Zustand, React Query, React Hook Form, Zod, Recharts, NextAuth, Tailwind CSS, shadcn/ui (Radix UI), Framer Motion |
 | **Backend** | Node.js, Express.js, REST APIs, Prisma ORM, Socket.io, Passport.js, JWT, node-cron, Nodemailer, Strapi (headless CMS) |
-| **Database** | MongoDB, Mongoose, Prisma, Firebase |
+| **Database** | MongoDB, Mongoose, PostgreSQL, Firebase |
 | **AI & LLM** | Anthropic Claude API, OpenAI API, Prompt Engineering, Structured Outputs, Token Optimization, SSE Streaming |
 | **Integrations** | Stripe, Google OAuth, Claude API, OpenAI API |
 | **DevOps** | Vercel, Heroku, Git, GitHub, GitHub Actions (CI/CD), Nginx |
